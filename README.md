@@ -1,4 +1,4 @@
-# Python Estudos
+# Chatbot em Python para responder a dúvidas frequentes no ambiente corporativo.
 
 Repositório com exercícios e projetos desenvolvidos durante meus estudos de Python.
 
